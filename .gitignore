@@ -1,0 +1,82 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ===============================
+# Virtual environments
+# ===============================
+.env
+.venv
+venv/
+env/
+
+# ===============================
+# Jupyter
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Logs & temp files
+# ===============================
+*.log
+*.tmp
+*.swp
+
+# ===============================
+# Large datasets (RAW + PROCESSED)
+# ===============================
+data/raw/
+data/processed/
+data/prompts/
+
+# ===============================
+# Model outputs & artifacts
+# ===============================
+outputs/
+results/
+experiments/
+
+# ===============================
+# Saved tensors / checkpoints
+# ===============================
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# ===============================
+# Figures & plots (auto-generated)
+# ===============================
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# ===============================
+# LaTeX build files (keep source)
+# ===============================
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+
+# ===============================
+# Cache
+# ===============================
+.cache/

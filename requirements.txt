@@ -1,0 +1,41 @@
+# Core numerical & scientific computing
+numpy
+scipy
+pandas
+
+# Deep learning frameworks
+torch
+torchvision
+torchaudio
+
+# NLP / LLM utilities
+transformers
+datasets
+sentencepiece
+tokenizers
+accelerate
+
+# Calibration & evaluation
+scikit-learn
+torchmetrics
+
+# Experiment management
+pyyaml
+tqdm
+wandb
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook support
+jupyter
+ipykernel
+
+# API / environment handling
+python-dotenv
+requests
+
+# Logging & utilities
+loguru
+rich

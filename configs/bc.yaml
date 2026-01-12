@@ -1,0 +1,8 @@
+seed: 42
+model_name: Qwen/Qwen2.5-7B-Instruct
+dataset: data/processed/qa_superglue_boolq.parquet
+batch_size: 8
+num_icl_examples: 4
+calibration: batch
+uncertainty: entropy
+output_dir: results/baseline_bc
